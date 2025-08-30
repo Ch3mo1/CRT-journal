@@ -31,5 +31,5 @@ The goal of this journal is to:
 
 ---
 
-## ⚡ Author  
-Boss – Trading CRT & Smart Money Concepts | Building mastery from 18 → 30.  
+## ⚡ Author 
+Chemo Trading CRT and smart money concepts
